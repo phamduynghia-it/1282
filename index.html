@@ -1,0 +1,126 @@
+<!-- Clone by @WusThanhDieu -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>website</title>
+        <link
+            href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="/static/css/app.css" />
+    </head>
+    <body class="font-sans antialiased">
+        <audio
+            id="background-music"
+            preload="auto"
+            playsinline
+            webkit-playsinline
+        >
+            <source src="/static/music/background.mp3" type="audio/mpeg" />
+            Your browser does not support the audio element.
+        </audio>
+        <div
+            id="app"
+            data-page='{
+        "component": "views/home",
+        "props": {
+          "errors": {},
+          "name": "Github NguyenQuocViet",
+          "quote": {
+            "message": "",
+            "author": ""
+          },
+          "auth": {
+            "user": null
+          },
+          "ziggy": {
+            "port": null,
+            "defaults": [],
+            "routes": {
+              "home": {
+                "uri": "/",
+                "methods": ["GET", "HEAD"]
+              },
+              "show-create-form": {
+                "uri": "create-message/{id?}",
+                "methods": ["GET", "HEAD"],
+                "parameters": ["id"]
+              },
+              "create-form": {
+                "uri": "create-message",
+                "methods": ["POST"]
+              },
+              "login": {
+                "uri": "login",
+                "methods": ["GET", "HEAD"]
+              },
+              "logout": {
+                "uri": "logout",
+                "methods": ["POST"]
+              },
+              "storage.local": {
+                "uri": "storage/{path}",
+                "methods": ["GET", "HEAD"],
+                "wheres": {
+                  "path": ".*"
+                },
+                "parameters": ["path"]
+              }
+            },
+            "location": ""
+          },
+          "message": "",
+          "client": {
+            "fontName": "Mali",
+            "color": "#ff0019",
+            "messages": [
+         "Tổ 3 12A1 2025-2026",
+"Nguyễn Hồng Tuyết Nhung",
+"Tạ Nguyễn Tiến Minh",
+"Phạm Thị Anh Thư",
+"Phạm Thị Kiều Chinh",
+"Phan Lưu Uyển Nhi",
+"Phan Nguyễn Ý Nhi",
+"Phạm Nguyễn Thảo Uyên",
+"Phạm Thị Hà Linh",
+"Đỗ Quỳnh Giao",
+"Trần Đỗ Kiểu Dung",
+"Ninh Tuấn Hoàng",
+"Trần Duy Anh Khoa",
+"Tống Nguyễn Đức Hoàng",
+"Nguyễn Bùi Đại Nghĩa",
+"Đỗ Nguyện Vọng 1",
+"Công thành danh toại",
+"Vạn sự hanh thông",
+"Giữ trọn hoài bão tuổi trẻ",
+"CHÚNG M PHIỀN QUÁ",
+"CÓ TÍNH NỘP BÀI KHÔNG ĐÂY?",
+"Đi ăn lẩu đi",
+"TOXIC TỘC CHINH",
+"Minh với Mic cãi nhau",
+"em xinh và anh tạp hoá",
+"suốt ngày bánh tráng hôi lớp",
+"I MISS YOU",
+"Chasing the fading summer",
+"Time flies. Memories stay",
+"Goodbye, our wildest youth"
+
+            ],
+            "music": "//https://files.catbox.moe/d06oeq.mp3"
+          },
+          "clientId": "/"
+        },
+        "url": "/",
+        "version": "",
+        "clearHistory": false,
+        "encryptHistory": false
+      }
+      '
+        ></div>
+        <script type="module" src="/static/js/app.js"></script>
+        <script type="module" src="/static/js/home.js"></script>
+        <script type="module" src="/static/js/audio.js"></script>
+    </body>
+</html>
